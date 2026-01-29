@@ -27,7 +27,7 @@ class ProfileProvider with ChangeNotifier {
       }
 
       final response = await http.get(
-        Uri.parse('http://10.148.154.186:8000/api/profile'),
+        Uri.parse('http://192.168.1.13:8000/api/profile'),
         headers: {
           'Content-Type': 'application/json',
           'Authorization': 'Bearer $token',
@@ -100,7 +100,7 @@ class ProfileProvider with ChangeNotifier {
       }
 
       final response = await http.get(
-        Uri.parse('http://10.148.154.186:8000/api/profile/check'),
+        Uri.parse('http://192.168.1.13:8000/api/profile/check'),
         headers: {
           'Content-Type': 'application/json',
           'Authorization': 'Bearer $token',
@@ -131,7 +131,7 @@ class ProfileProvider with ChangeNotifier {
       }
 
       final response = await http.post(
-        Uri.parse('http://10.148.154.186:8000/api/profile/store'),
+        Uri.parse('http://192.168.1.13:8000/api/profile/store'),
         headers: {
           'Content-Type': 'application/json',
           'Authorization': 'Bearer $token',
@@ -167,7 +167,7 @@ class ProfileProvider with ChangeNotifier {
       }
 
       final response = await http.put(
-        Uri.parse('http://10.148.154.186:8000/api/profile/update/$id'),
+        Uri.parse('http://192.168.1.13:8000/api/profile/update/$id'),
         headers: {
           'Content-Type': 'application/json',
           'Authorization': 'Bearer $token',
@@ -202,7 +202,7 @@ class ProfileProvider with ChangeNotifier {
       }
 
       final response = await http.post(
-        Uri.parse('http://10.148.154.186:8000/api/profile/upload-image'),
+        Uri.parse('http://192.168.1.13:8000/api/profile/upload-image'),
         headers: {
           'Content-Type': 'application/json',
           'Authorization': 'Bearer $token',
